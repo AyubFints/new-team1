@@ -60,7 +60,7 @@ function Category() {
 
         <div className="card">
           <div className="img-wrapper">
-            <img src={weddingImg} alt=Images🪄"" />
+            <img src={weddingImg} alt="Images🪄" />
           </div>
           <h4>Wedding Clothes</h4>
           <p>52 items</p>
