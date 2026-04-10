@@ -13,7 +13,8 @@ function Category() {
   return (
     <div className="bigpart">
       <div className="category-header">
-        <h3>Categories</h3>
+        <h3 className="categori">Categories</h3>
+        <button className="btn">+ Add Category</button>
       </div>
 
       <div className="Categories">

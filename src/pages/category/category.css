@@ -9,7 +9,6 @@
   margin-bottom: 20px;
 }
 
-
 .Categories {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -20,7 +19,7 @@
   background: white;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .img-wrapper {
@@ -46,11 +45,9 @@
   border-radius: 4px;
   cursor: pointer;
   font-weight: 500;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   opacity: 0;
 }
-
-
 
 .card h4 {
   margin: 15px 15px 5px 15px;
@@ -62,4 +59,19 @@
   margin: 0 15px 15px 15px;
   color: grey;
   font-size: 14px;
+}
+
+.btn {
+  background-color: #1E5EFF;
+  color: #FFFFFF;
+  width: 174px;
+  Height: 40px;
+  top: 96px;
+  cursor: pointer;
+  left: 1226px;
+}
+.categori{
+  width: 130px;
+  height: 36px;
+  top: 98px;
 }
